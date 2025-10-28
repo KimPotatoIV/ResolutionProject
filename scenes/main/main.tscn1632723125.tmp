@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://civ60fovavl1d"]
+
+[ext_resource type="Script" uid="uid://cpulh2yt3p7hr" path="res://scenes/main/main.gd" id="1_hyk8p"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_hyk8p")
+
+[node name="OptionButton" type="OptionButton" parent="."]
+offset_right = 32.0
+offset_bottom = 20.0
